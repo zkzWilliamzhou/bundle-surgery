@@ -1,5 +1,7 @@
 # bundle-surgery
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **Surgical bundle editing — modify production JS without re-building or invalidating cache.**
 
 ## Problem
@@ -48,7 +50,7 @@ const newBundle = applyPatch(original, patch);
 ## Quick Start
 
 ```bash
-npm install bundle-surgery
+npm installNone github:zkzWilliamzhou/bundle-surgery
 ```
 
 ```javascript
