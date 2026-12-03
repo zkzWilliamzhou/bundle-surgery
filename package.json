@@ -1,10 +1,17 @@
 {
-  "name": "bundle-surgery",
+  "name": "@zkzwilliamzhou/bundle-surgery",
   "version": "0.1.0",
   "description": "Surgical bundle editing for production JavaScript without rebuilding",
   "main": "src/index.js",
   "type": "module",
-  "keywords": ["bundle", "patch", "ast", "production", "hotfix", "javascript"],
+  "keywords": [
+    "bundle",
+    "patch",
+    "ast",
+    "production",
+    "hotfix",
+    "javascript"
+  ],
   "license": "MIT",
   "scripts": {
     "test": "node --test test/*.test.js",
