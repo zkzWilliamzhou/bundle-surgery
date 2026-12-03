@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/bundle-surgery",
+  "name": "@zkz-william/bundle-surgery",
   "version": "0.1.0",
   "description": "Surgical bundle editing for production JavaScript without rebuilding",
   "main": "src/index.js",
