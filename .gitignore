@@ -1,19 +1,5 @@
-# Dependencies (already committed historically; ignored going forward)
 node_modules/
-
-# Python
+vendor/
+skills-vendor/
+third_party_skills/
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.coverage
-*.egg-info/
-dist/
-build/
-
-# Environment
-.env
-.env.*
-!.env.example
-
-# OS / editors
-.DS_Store
